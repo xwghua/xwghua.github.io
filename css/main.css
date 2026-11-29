@@ -562,7 +562,14 @@ input::placeholder {
 
 
 /* Site header / menu (v5-style purple bar, white text) ------------------- */
-.site-header { background: var(--nd-blue); }
+.site-header {
+  background-color: var(--nd-blue);
+  /* Tohoku emblem watermark on the right, cropped by the bar like the reference */
+  background-image: url("../img/menu-pattern.png");
+  background-repeat: no-repeat;
+  background-size: 250px auto;
+  background-position: right 4% top -40px;
+}
 .site-header-inner {
   max-width: 1400px;
   margin: 0 auto;
@@ -729,4 +736,10 @@ input::placeholder {
   --bs-blue-900: #1b083c;
   --bs-primary-base: #3E1485;
   --bs-primary-bg: #3E1485;
+}
+@media (max-width: 1279.98px) {
+  .site-header { background-size: 190px auto; background-position: right 70px top -28px; }
+}
+@media (max-width: 575.98px) {
+  .site-header { background-size: 150px auto; background-position: right -35px top -45px; }
 }
