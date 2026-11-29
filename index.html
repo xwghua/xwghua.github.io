@@ -46,17 +46,67 @@
 
   <!-- <div class="spacer-div-3 hidden-xs hidden-xs"></div> -->
 
-  <!-- Top banner (img/hua-team-banner.jpg), shown in full inside the page container -->
-  <div id="top-banner" class="container mt-4">
-    <img src="img/hua-team-banner.jpg" alt="PhD student positions: join the Hua Team at Goda Lab in the XPRIZE Healthspan Finals" class="img-fluid w-100 rounded shadow-sm" onerror="this.parentElement.style.display='none'">
+  <!-- Banner carousel (Bootstrap 6 carousel, see getbootstrap.com/docs/6.0/examples/carousel/) -->
+  <div id="homeCarousel" class="carousel slide home-carousel" data-bs-autoplay="true" data-bs-interval="6000">
+    <div class="carousel-inner">
+        <div class="carousel-item active">
+          <a href="index.html#recruiting" aria-label="Join the Goda Lab"><img src="img/hua-team-banner.jpg" class="d-block w-100 h-100" alt="PhD student positions: join Goda Lab in the XPRIZE Healthspan Finals"></a>
+        </div>
+        <div class="carousel-item">
+          <img src="img/carousel-2.jpg" class="d-block w-100 h-100" alt="Fluorescence image of a cell">
+          <div class="carousel-hero text-start d-none md:d-block">
+            <h2>Hua Team</h2>
+            <p class="opacity-75">Optical imaging systems for biomedical research</p>
+            <p><a class="btn btn-goda" href="academics.html">Meet the team</a></p>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img src="img/carousel-3.jpg" class="d-block w-100 h-100" alt="Microscopy instruments and measurements">
+          <div class="carousel-hero text-start d-none md:d-block">
+            <h2>Publications</h2>
+            <p class="opacity-75">Research articles, conference proceedings and patents</p>
+            <p><a class="btn btn-goda" href="publication.html">Learn more</a></p>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img src="img/carousel-4.jpg" class="d-block w-100 h-100" alt="3D-printed optical parts and a phase mask">
+          <div class="carousel-hero text-start d-none md:d-block">
+            <h2>Projects &amp; Tools</h2>
+            <p class="opacity-75">Software and hardware tools we have built</p>
+            <p><a class="btn btn-goda" href="more.html">Learn more</a></p>
+          </div>
+        </div>
+    </div>
+    <div class="container d-flex justify-content-between align-items-center mt-2">
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#homeCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+        <button type="button" data-bs-target="#homeCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+        <button type="button" data-bs-target="#homeCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+        <button type="button" data-bs-target="#homeCarousel" data-bs-slide-to="3" aria-label="Slide 4"></button>
+      </div>
+      <div>
+        <button class="btn-icon btn-sm carousel-control-play-pause" type="button" data-bs-target="#homeCarousel" aria-label="Pause" data-bs-pause-label="Pause" data-bs-play-label="Play">
+          <span class="carousel-icon-pause" aria-hidden="true"></span>
+          <span class="carousel-icon-play" aria-hidden="true"></span>
+        </button>
+        <button class="btn-icon btn-sm" type="button" data-bs-target="#homeCarousel" data-bs-slide="prev">
+          <span class="carousel-icon-prev" aria-hidden="true"></span>
+          <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="btn-icon btn-sm" type="button" data-bs-target="#homeCarousel" data-bs-slide="next">
+          <span class="carousel-icon-next" aria-hidden="true"></span>
+          <span class="visually-hidden">Next</span>
+        </button>
+      </div>
+    </div>
   </div>
 
   <!-- Main content    -->
   <div id="wrapper" class="container home-wrapper">
 
     <div class="row">
-      <div class="lg:col-8 px-4" align="justify">
-        <h3 style="margin-top: 0;"><span>Join the Hua Team</span></h3>
+      <div class="lg:col-6 px-4" align="justify">
+        <h3 style="margin-top: 0;"><span>Join the Goda Lab</span></h3>
         <div id="recruiting">
           <p>We are recruiting highly motivated graduate students to join Goda Lab (<a href="https://lnkd.in/gP7s2dUP" target="_blank">https://lnkd.in/gP7s2dUP</a>) in the School of Science at the The University of Tokyo or the School of Medicine at Tohoku University and take part in one of the world’s most ambitious challenges in longevity science: XPRIZE Healthspan (<a href="https://lnkd.in/g8PKnV7Q" target="_blank">https://lnkd.in/g8PKnV7Q</a>).</p>
 
@@ -84,11 +134,14 @@
 
           <p><strong>Let’s engineer the future of healthy longevity.</strong></p>
 
-          <p><a class="btn btn-solid theme-primary btn-sm" href="mailto:xhua@g.ecc.u-tokyo.ac.jp"><i class="fa fa-fw fa-at"></i> Contact: xhua@g.ecc.u-tokyo.ac.jp</a></p>
+          <p><a class="btn btn-goda" href="mailto:goda@chem.s.u-tokyo.ac.jp"><i class="fa fa-fw fa-at"></i> Contact: goda@chem.s.u-tokyo.ac.jp</a></p>
         </div>
       </div>
 
-      <div class="lg:col-4 px-4" id="news-column">
+      <div class="lg:col-6 px-4" id="news-column">
+        <div class="text-center mb-4" id="visitor-map">
+          <script type="text/javascript" id="mapmyvisitors" src="//mapmyvisitors.com/map.js?d=n2XIATS8VCvh_saY8b7oFF3LGsKHKb0CBqioWqDISdE&cl=ffffff&w=a"></script>
+        </div>
             <h4>News (Updated in Apr. 1st, 2026)</h4>
 
         <ul>
@@ -97,6 +150,12 @@
           <li>Xuanwen has been listed as the co-first-author of a paper <i><a href="https://doi.org/10.1007/s44258-025-00070-6" target="_blank">(Zhao, Hua, et al.)"A review of light-field imaging in biomedical sciences."</a><strong>Med-X.</strong></i> (Dec. 16th,2025).</li>
           <li>Xuanwen has been listed as the co-first-author of a paper <i><a href="https://doi.org/10.1038/s41467-025-65941-3" target="_blank">(Han, Hua, Qi, et al.)"Volumetric localization microscopy with deep learning."</a><strong>Nature Communications.</strong></i> (Dec. 8th,2025).</li>
           <li>Xuanwen's US patent application named <i><a href="https://patents.google.com/patent/US20250264397A1" target="_blank">"Light-field Flow Cytometer"</a></i> has been published, any interest in potential commercialization is greatly welcomed (Aug.29th,2025).</li>
+        </ul>
+
+
+        <div id="read-more">
+
+        <ul>
           <li>Xuanwen has been named a 2024 Top Scholar (#57, top 0.5% of all scholars worldwide) in the field of Microscopy by ScholarGPS (Jun.23rd,2025).</li>
           <li>Xuanwen has been listed as the co-author of a paper <i><a href="https://doi.org/10.1364/OE.559124" target="_blank">(Wu, Liu, et al.)"PEARL: projection-estimation accelerated Richardson-Lucy deconvolution for rapid volumetric imaging."</a><strong>Optics Express.</strong></i> (May 22nd,2025).</li>
           <li>Xuanwen has been listed as the co-author of a paper <i><a href="https://doi.org/10.1016/j.crmeth.2025.101031" target="_blank">(Gao, et al.)"Fluorescence microscopy through scattering media with robust matrix factorization."</a><strong>Cell Reports Methods.</strong></i> (May 19th,2025).</li>
@@ -110,12 +169,6 @@
           <li>Xuanwen has been listed as the co-author of a paper <i><a href="https://doi.org/10.1364/BOE.521521" target="_blank">(Gao, et al.)"hydroSIM: super-resolution speckle illumination microscopy with a hydrogel diffuser."</a><strong>Biomedical Optics Express.</strong></i> (May 3rd,2024)</li>
           <li>Xuanwen published a paper as the first author <i><a href="https://doi.org/10.1038/s41467-024-46250-7" target="_blank">(Hua, Han, et al.) "Light-Field Flow Cytometry for High-Resolution, Volumetric, and Multiparametric 3D Single-Cell Analysis."</a><strong>Nature Communications.</strong></i> (Mar.4th,2024)</li>
           <li>Xuanwen has been listed as the coauthor of a paper <i><a href="https://doi.org/10.1073/pnas.2307801120" target="_blank">(Radmand, et al.)"Cationic cholesterol-dependent LNP delivery to the liver, heart, and lung."</a><strong>Proceedings of the National Academy of Sciences.</strong></i> (Mar.4th,2024)</li>
-        </ul>
-
-
-        <div id="read-more">
-
-        <ul>
           <li><strong>Xuanwen passed the Ph.D. thesis defense and got the Ph.D. degree on Nov. 10th, 2023.</strong></li>
           <li>Xuanwen has been listed as the co-author of a paper <i><a href="https://doi.org/10.1126/sciadv.adg9245" target="_blank">(Mandracchia, et al.)"Optimal sparsity allows reliable system-aware restoration of fluorescence microscopy images."</a><strong>Science Advances.</strong></i> (Aug.30th,2023)
           <p><strong>Chosen as the Cover of <a href="https://www.science.org/toc/sciadv/9/35" target="_blank">Science Advances [VOLUME 9|ISSUE 35|1 SEP 2023]</a></strong></p></li>
@@ -153,9 +206,6 @@
 
         <span class="badge theme-primary pointer" id="badge-more" style="cursor: pointer;">More</span>
 
-        <div class="text-center mt-4">
-          <script type="text/javascript" id="mapmyvisitors" src="//mapmyvisitors.com/map.js?d=n2XIATS8VCvh_saY8b7oFF3LGsKHKb0CBqioWqDISdE&cl=ffffff&w=a"></script>
-        </div>
       </div>
     </div>
 

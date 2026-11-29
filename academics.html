@@ -49,99 +49,112 @@
     <h2 class="mb-2">Goda Lab | Hua Team</h2>
     <p class="about-intro">The Hua Team is a research team within <a href="https://goda.chem.s.u-tokyo.ac.jp/" target="_blank">Goda Lab</a>, led by Principal Investigator Prof. Keisuke Goda, with members at the School of Science, The University of Tokyo and the <a href="https://www.serendipity.sirius.tohoku.ac.jp/" target="_blank">SiRIUS Institute of Medical Research, Tohoku University</a>.</p>
 
-    <!-- ===================== Team leader ===================== -->
-    <h3><span>Team Leader</span></h3>
-    <div class="row">
-      <div class="lg:col-4 mb-4">
-        <div class="profile-card text-center">
-          <img class="rounded-circle img-fluid shadow-sm profile-photo" src="img/ME.jpg" alt="Image of Xuanwen Hua">
-          <p class="profile-name mb-0">Xuanwen Hua, Ph.D.</p>
-          <p class="profile-name-alt">華 軒文</p>
-          <p class="profile-affil">Assistant Professor, Goda Lab<br>
-            SiRIUS Institute of Medical Research<br>
-            School of Medicine, Tohoku University</p>
-
-          <ul class="list-unstyled profile-contact text-start">
-            <li><i class="fa fa-fw fa-at"></i> <a href="mailto:xhua@g.ecc.u-tokyo.ac.jp">xhua@g.ecc.u-tokyo.ac.jp</a></li>
-            <li><i class="fa fa-fw fa-briefcase"></i> School of Medicine Building 5, 2-1 Seiryomachi, Aoba Ward, Sendai, Miyagi 980-0872, Japan</li>
-          </ul>
-          <iframe class="profile-map" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d306.29989483219106!2d140.8579397022948!3d38.26953270178361!2m3!1f0!2f39.405570338585186!3f0!3m2!1i1024!2i768!4f35!3m3!1m2!1s0x5f8a29c5476d805d%3A0x1e289af2122216fb!2z5p2x5YyX5aSn5a2m5Yy75a2m6YOoNeWPt-mkqA!5e1!3m2!1sen!2sus!4v1775009901180!5m2!1sen!2sus" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Map of Tohoku University School of Medicine Building 5"></iframe>
-          <a class="btn btn-solid theme-primary btn-sm mt-3" href="vitae.html"><i class="far fa-file-pdf fa-fw"></i> Curriculum Vitae</a>
-        </div>
-      </div>
-
-      <div class="lg:col-8 px-4">
-        <p class="research-focus"><strong>Research focus:</strong> optical imaging systems for biomedical research, including wavefront engineering, high-resolution light-field microscopy, 3D super-resolution imaging, and 3D imaging flow cytometry, combined with deep learning and computational optics. Broader interests include quantum imaging, meta-photonics, and optical AI.</p>
-
-        <h4 class="mt-4">Career &amp; Education</h4>
-        <div class="row">
-          <div class="md:col-6 mb-4">
-            <h5 class="tl-heading"><i class="fa fa-fw fa-briefcase"></i> Positions</h5>
-            <ul class="timeline">
-              <li>
-                <div class="tl-when">Jul. 2026 &ndash; present</div>
-                <div class="tl-what">Assistant Professor &amp; Team Leader, Hua Team</div>
-                <div class="tl-where"><a href="https://goda.chem.s.u-tokyo.ac.jp/" target="_blank">Goda Lab</a>, <a href="https://www.sirius.tohoku.ac.jp/" target="_blank">SiRIUS Institute of Medical Research</a>, Tohoku University</div>
-              </li>
-              <li>
-                <div class="tl-when">Apr. 2024 &ndash; Apr. 2026</div>
-                <div class="tl-what">Postdoctoral Fellow, Biomedical Engineering</div>
-                <div class="tl-where"><a href="https://sites.google.com/site/thejialab/" target="_blank">Dr. Shu Jia's Lab for Systems Biophotonics</a>, Georgia Institute of Technology</div>
-              </li>
-            </ul>
-          </div>
-
-          <div class="md:col-6 mb-4">
-            <h5 class="tl-heading"><i class="fa fa-fw fa-graduation-cap"></i> Education</h5>
-            <ul class="timeline">
-              <li>
-                <div class="tl-when">2016 &ndash; 2024</div>
-                <div class="tl-what">Ph.D. in Biomedical Engineering</div>
-                <div class="tl-where">Joint Georgia Tech &amp; Emory University Program (<a href="https://bme.gatech.edu/" target="_blank">Coulter Department of BME</a>); began at Stony Brook University, transferred in 2018</div>
-                <div class="tl-note">Thesis: <em>"Toward Light-Field Interrogation of Cell Biology: Physics, Computation, and Systems"</em> (defended Nov. 2023, conferred May 2024)</div>
-              </li>
-              <li>
-                <div class="tl-when">2012 &ndash; 2016</div>
-                <div class="tl-what">B.S. in Applied Physics</div>
-                <div class="tl-where"><a href="http://en.ustc.edu.cn/" target="_blank">University of Science and Technology of China</a>, School of Physical Sciences</div>
-                <div class="tl-note">Biophysics research on 3D tracking and fluorescence imaging of microparticle and microorganism motility in <a href="http://staff.ustc.edu.cn/~jhyuan/" target="_blank">Dr. Junhua Yuan's lab</a>; Zhao-Zhongyao Applied Physics Elites Group</div>
-              </li>
-            </ul>
-          </div>
-        </div>
-
-        <figure class="text-center hooding-photo">
-          <img class="rounded img-fluid shadow-sm" src="img/PhD hooding.jpg" alt="Ph.D. hooding ceremony, May 2024">
-          <figcaption class="small mt-2">Ph.D. hooding ceremony, May 2nd, 2024</figcaption>
-        </figure>
-      </div>
-    </div>
-
     <!-- ===================== Team members ===================== -->
+    <!-- Left: team leader. Right: member grid, swapped for a member's details when "Learn more" is clicked.
+         To add a member: copy the member card template into #member-grid, and (optionally) the detail
+         template below #member-grid, using the same data-member id. -->
     <h3><span>Team Members</span></h3>
-    <div class="row" id="team-members">
-      <div class="sm:col-6 lg:col-3 mb-4">
-        <div class="member-card text-center">
-          <img class="rounded-circle img-fluid shadow-sm member-photo" src="img/ME.jpg" alt="Xuanwen Hua">
-          <p class="member-name">Xuanwen Hua</p>
-          <p class="member-role">Team Leader</p>
+    <div class="row team-layout">
+      <div class="md:col-4 lg:col-3 mb-4">
+        <div class="member-card leader-card text-center">
+          <img class="rounded-circle img-fluid shadow-sm member-photo leader-photo" src="img/ME.jpg" alt="Xuanwen Hua">
+          <p class="member-name">Xuanwen Hua, Ph.D.</p>
+          <p class="member-name-alt">華 軒文</p>
+          <p class="member-role leader-role">Team Leader</p>
+          <button type="button" class="btn btn-goda btn-sm member-toggle mt-3" data-member="hua" aria-controls="detail-hua" aria-expanded="false" data-closed-label="Learn more about me" data-open-label="Show less"><span class="toggle-label">Learn more about me</span> <i class="fa fa-chevron-down toggle-icon" aria-hidden="true"></i></button>
         </div>
       </div>
-      <!-- Add one card per member, copying this block:
-      <div class="sm:col-6 lg:col-3 mb-4">
-        <div class="member-card text-center">
-          <img class="rounded-circle img-fluid shadow-sm member-photo" src="img/member-name.jpg" alt="Member Name">
-          <p class="member-name">Member Name</p>
-          <p class="member-role">Ph.D. Student, The University of Tokyo</p>
+
+      <div class="md:col-8 lg:col-9">
+        <!-- All members -->
+        <div class="row" id="member-grid">
+          <!-- Member card template (copy into this grid):
+          <div class="sm:col-6 lg:col-4 mb-4">
+            <div class="member-card text-center">
+              <img class="rounded-circle img-fluid shadow-sm member-photo" src="img/member-id.jpg" alt="Member Name">
+              <p class="member-name">Member Name</p>
+              <p class="member-role">Ph.D. Student, The University of Tokyo</p>
+              <button type="button" class="btn btn-goda btn-sm member-toggle mt-3" data-member="member-id" aria-controls="detail-member-id" aria-expanded="false" data-closed-label="Learn more" data-open-label="Show less"><span class="toggle-label">Learn more</span> <i class="fa fa-chevron-down toggle-icon" aria-hidden="true"></i></button>
+            </div>
+          </div>
+          -->
+          <div class="sm:col-6 lg:col-4 mb-4">
+            <a class="member-card member-open text-center d-block" href="index.html#recruiting">
+              <span class="member-photo member-placeholder"><i class="fa fa-plus"></i></span>
+              <p class="member-name">This could be you</p>
+              <p class="member-role">We are recruiting graduate students. See Join the Goda Lab.</p>
+            </a>
+          </div>
         </div>
-      </div>
-      -->
-      <div class="sm:col-6 lg:col-3 mb-4">
-        <a class="member-card member-open text-center d-block" href="index.html#recruiting">
-          <span class="member-photo member-placeholder"><i class="fa fa-plus"></i></span>
-          <p class="member-name">This could be you</p>
-          <p class="member-role">We are recruiting graduate students. See Join the Hua Team.</p>
-        </a>
+
+        <!-- Xuanwen's details (shown instead of the grid) -->
+        <div class="member-detail" id="detail-hua" hidden>
+          <p class="detail-affil">Assistant Professor, Goda Lab &middot; SiRIUS Institute of Medical Research &middot; School of Medicine, Tohoku University</p>
+          <p class="research-focus"><strong>Research expertise:</strong> optical imaging systems for biomedical research, including wavefront engineering, high-resolution light-field microscopy, 3D super-resolution imaging, and 3D imaging flow cytometry, combined with deep learning and computational optics. Broader interests include quantum imaging, meta-photonics, and optical AI.</p>
+
+          <h4 class="mt-4">Career &amp; Education</h4>
+          <div class="row">
+            <div class="lg:col-6 mb-4">
+              <h5 class="tl-heading"><i class="fa fa-fw fa-briefcase"></i> Positions</h5>
+              <ul class="timeline">
+                <li>
+                  <div class="tl-when">Jul. 2026 &ndash; present</div>
+                  <div class="tl-what">Assistant Professor &amp; Team Leader, Hua Team</div>
+                  <div class="tl-where"><a href="https://goda.chem.s.u-tokyo.ac.jp/" target="_blank">Goda Lab</a>, <a href="https://www.sirius.tohoku.ac.jp/" target="_blank">SiRIUS Institute of Medical Research</a>, Tohoku University</div>
+                </li>
+                <li>
+                  <div class="tl-when">Apr. 2024 &ndash; Apr. 2026</div>
+                  <div class="tl-what">Postdoctoral Fellow, Biomedical Engineering</div>
+                  <div class="tl-where"><a href="https://sites.google.com/site/thejialab/" target="_blank">Dr. Shu Jia's Lab for Systems Biophotonics</a>, Georgia Institute of Technology</div>
+                </li>
+              </ul>
+            </div>
+
+            <div class="lg:col-6 mb-4">
+              <h5 class="tl-heading"><i class="fa fa-fw fa-graduation-cap"></i> Education</h5>
+              <ul class="timeline">
+                <li>
+                  <div class="tl-when">2016 &ndash; 2024</div>
+                  <div class="tl-what">Ph.D. in Biomedical Engineering</div>
+                  <div class="tl-where">Joint Georgia Tech &amp; Emory University Program (<a href="https://bme.gatech.edu/" target="_blank">Coulter Department of BME</a>); began at Stony Brook University, transferred in 2018</div>
+                  <div class="tl-note">Thesis: <em>"Toward Light-Field Interrogation of Cell Biology: Physics, Computation, and Systems"</em> (defended Nov. 2023, conferred May 2024)</div>
+                </li>
+                <li>
+                  <div class="tl-when">2012 &ndash; 2016</div>
+                  <div class="tl-what">B.S. in Applied Physics</div>
+                  <div class="tl-where"><a href="http://en.ustc.edu.cn/" target="_blank">University of Science and Technology of China</a>, School of Physical Sciences</div>
+                  <div class="tl-note">Biophysics research on 3D tracking and fluorescence imaging of microparticle and microorganism motility in <a href="http://staff.ustc.edu.cn/~jhyuan/" target="_blank">Dr. Junhua Yuan's lab</a>; Zhao-Zhongyao Applied Physics Elites Group</div>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="row align-items-start">
+            <div class="lg:col-6 mb-4">
+              <h5 class="tl-heading"><i class="fa fa-fw fa-map-marker-alt"></i> Contact</h5>
+              <ul class="list-unstyled profile-contact">
+                <li><i class="fa fa-fw fa-at"></i> <a href="mailto:xhua@g.ecc.u-tokyo.ac.jp">xhua@g.ecc.u-tokyo.ac.jp</a></li>
+                <li><i class="fa fa-fw fa-briefcase"></i> School of Medicine Building 5, 2-1 Seiryomachi, Aoba Ward, Sendai, Miyagi 980-0872, Japan</li>
+              </ul>
+              <iframe class="profile-map" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d306.29989483219106!2d140.8579397022948!3d38.26953270178361!2m3!1f0!2f39.405570338585186!3f0!3m2!1i1024!2i768!4f35!3m3!1m2!1s0x5f8a29c5476d805d%3A0x1e289af2122216fb!2z5p2x5YyX5aSn5a2m5Yy75a2m6YOoNeWPt-mkqA!5e1!3m2!1sen!2sus!4v1775009901180!5m2!1sen!2sus" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Map of Tohoku University School of Medicine Building 5"></iframe>
+              <a class="btn btn-goda btn-sm mt-3" href="vitae.html"><i class="far fa-file-pdf fa-fw"></i> Curriculum Vitae</a>
+            </div>
+            <div class="lg:col-6 mb-4">
+              <figure class="text-center hooding-photo mb-0">
+                <img class="rounded img-fluid shadow-sm" src="img/PhD hooding.jpg" alt="Ph.D. hooding ceremony, May 2024">
+                <figcaption class="small mt-2">Ph.D. hooding ceremony, May 2nd, 2024</figcaption>
+              </figure>
+            </div>
+          </div>
+        </div>
+
+        <!-- Member detail template (copy below, same id as the card's data-member):
+        <div class="member-detail" id="detail-member-id" hidden>
+          <button type="button" class="btn btn-subtle theme-secondary btn-sm member-toggle mb-3" data-member="member-id" aria-controls="detail-member-id" aria-expanded="false" data-closed-label="Back to all members" data-open-label="Back to all members"><i class="fa fa-arrow-left" aria-hidden="true"></i> <span class="toggle-label">Back to all members</span></button>
+          <h4>Member Name</h4>
+          <p>Short bio, education, research interests ...</p>
+        </div>
+        -->
       </div>
     </div>
 

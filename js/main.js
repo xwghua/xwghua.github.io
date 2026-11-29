@@ -1,5 +1,28 @@
 $(document).ready(function() {
 
+  // Site menu: hamburger toggle on narrow screens --------------------------
+  $(document).on("click", ".site-nav-toggle", function() {
+    var open = $(this).attr("aria-expanded") === "true";
+    $(this).attr("aria-expanded", open ? "false" : "true");
+    $("#siteNavLinks").stop(true, true).slideToggle(200);
+  });
+
+  // Highlight the current page in the menu once navbar.html has loaded
+  var tries = 0;
+  var markActive = setInterval(function() {
+    var links = $("#siteNavLinks .nav-link");
+    if (links.length || ++tries > 50) {
+      clearInterval(markActive);
+      var page = location.pathname.split("/").pop() || "index.html";
+      links.each(function() {
+        var href = $(this).attr("href");
+        var target = href.indexOf("xwghua.github.io/") > -1 && !href.split("xwghua.github.io/")[1] ? "index.html" : href;
+        if (target === page) { $(this).addClass("active").attr("aria-current", "page"); }
+      });
+    }
+  }, 100);
+
+
   // Write the page footer
   $("#page-footer").load("footer.html", function() {
 
@@ -75,6 +98,28 @@ $(document).ready(function() {
       $("#badge-more").empty().append("More");
     }
 
+  });
+
+  // Team Members: "Learn more" swaps the member grid for that member's details, and back --------
+  $(document).on("click", ".member-toggle", function() {
+    var id = $(this).data("member");
+    var $detail = $("#detail-" + id);
+    var opening = $detail.prop("hidden");
+
+    $(".member-detail").prop("hidden", true);
+    $(".member-toggle").attr("aria-expanded", "false").each(function() {
+      $(this).find(".toggle-label").text($(this).data("closed-label"));
+    });
+
+    if (opening) {
+      $("#member-grid").prop("hidden", true);
+      $detail.prop("hidden", false);
+      $('.member-toggle[data-member="' + id + '"]').attr("aria-expanded", "true").each(function() {
+        $(this).find(".toggle-label").text($(this).data("open-label"));
+      });
+    } else {
+      $("#member-grid").prop("hidden", false);
+    }
   });
 
   // open all accordion panels for possible printing or close -----------
