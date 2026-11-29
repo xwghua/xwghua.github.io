@@ -1,18 +1,18 @@
 :root {
   /* root color variables */
-  --bright-blue: #4c88c9;
+  --bright-blue: #6a3fb5;      /* purple accent (links, dots, icons) */
   --nd-blue: #3E1485;
   --body-background: #ffffff;
   --ghost-white: ghostwhite;
-  --alice-blue: aliceblue;
-  --footer-slate: #e6e8f1;
+  --alice-blue: #f5f1fb;       /* very light purple (card backgrounds) */
+  --footer-slate: #ece7f4;
   --white: white;
   --body-font: #666;
-  --slate-gray: lightslategray;
+  --slate-gray: #7d7390;       /* purple-grey secondary text */
   --silver: silver;
-  --graphite: #506578;
-  --trench-blue: #406885;
-  --light-blue: #d0e9fe;
+  --graphite: #564a6e;
+  --trench-blue: #46207f;      /* dark purple (headings, names) */
+  --light-blue: #ddd0f2;       /* light purple (lines, placeholders) */
   --chocolate: rgb(210, 105, 30);
   --maroon: maroon;
   --lightest-gray: #e9ecef;
@@ -227,7 +227,7 @@ h3:after {
 }
 
 .social-icons li a {
-  color: #1585cf;
+  color: var(--bright-blue);
 }
 
 /* Color --------------------------------------------- */
@@ -629,7 +629,7 @@ input::placeholder {
 .home-carousel .carousel-item {
   position: relative;
   aspect-ratio: 4 / 1;
-  background: #0c0c4b;
+  background: #1e0a40;
 }
 .home-carousel .carousel-item img { object-fit: cover; }
 .home-carousel .carousel-hero {
@@ -640,7 +640,7 @@ input::placeholder {
   max-width: 34rem;
   padding: 1rem 1.25rem;
   color: #fff;
-  background: rgba(12, 12, 75, .55);
+  background: rgba(30, 10, 64, .55);
   border-radius: .5rem;
 }
 .home-carousel .carousel-hero h2 { color: #fff !important; font-size: 1.6rem; margin-bottom: .25rem; }
@@ -715,3 +715,18 @@ input::placeholder {
 
 /* Plain-text e-mail (no link, "AT" form to keep crawlers away) */
 .contact-line { font-weight: 600; color: var(--trench-blue); }
+
+/* Purple theme: map Bootstrap's blue palette (primary, links, badges, tabs, focus rings) onto the menu purple */
+:root {
+  --bs-blue-100: #ece6f7;
+  --bs-blue-200: #d6c9ee;
+  --bs-blue-300: #b9a3e0;
+  --bs-blue-400: #8f6cc9;
+  --bs-blue-500: #3E1485;
+  --bs-blue-600: #3E1485;
+  --bs-blue-700: #331070;
+  --bs-blue-800: #270c56;
+  --bs-blue-900: #1b083c;
+  --bs-primary-base: #3E1485;
+  --bs-primary-bg: #3E1485;
+}
