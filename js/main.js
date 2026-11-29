@@ -100,28 +100,6 @@ $(document).ready(function() {
 
   });
 
-  // Team Members: "Learn more" swaps the member grid for that member's details, and back --------
-  $(document).on("click", ".member-toggle", function() {
-    var id = $(this).data("member");
-    var $detail = $("#detail-" + id);
-    var opening = $detail.prop("hidden");
-
-    $(".member-detail").prop("hidden", true);
-    $(".member-toggle").attr("aria-expanded", "false").each(function() {
-      $(this).find(".toggle-label").text($(this).data("closed-label"));
-    });
-
-    if (opening) {
-      $("#member-grid").prop("hidden", true);
-      $detail.prop("hidden", false);
-      $('.member-toggle[data-member="' + id + '"]').attr("aria-expanded", "true").each(function() {
-        $(this).find(".toggle-label").text($(this).data("open-label"));
-      });
-    } else {
-      $("#member-grid").prop("hidden", false);
-    }
-  });
-
   // open all accordion panels for possible printing or close -----------
   $(".expander").on("click", function() {
 

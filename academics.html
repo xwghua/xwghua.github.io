@@ -55,21 +55,32 @@
          template below #member-grid, using the same data-member id. -->
     <h3><span>Team Members</span></h3>
     <div class="row team-layout">
-      <div class="md:col-4 lg:col-3 mb-4">
+      <div class="md:col-5 lg:col-4 mb-4">
         <div class="member-card leader-card text-center">
           <img class="rounded-circle img-fluid shadow-sm member-photo leader-photo" src="img/ME.jpg" alt="Xuanwen Hua">
           <p class="member-name">Xuanwen Hua, Ph.D.</p>
           <p class="member-name-alt">華 軒文</p>
           <p class="member-role leader-role">Team Leader</p>
-          <button type="button" class="btn btn-goda btn-sm member-toggle mt-3" data-member="hua" aria-controls="detail-hua" aria-expanded="false" data-closed-label="Learn more about me" data-open-label="Show less"><span class="toggle-label">Learn more about me</span> <i class="fa fa-chevron-down toggle-icon" aria-hidden="true"></i></button>
+          <p class="profile-affil mt-2">Assistant Professor, Goda Lab<br>
+            SiRIUS Institute of Medical Research<br>
+            School of Medicine, Tohoku University</p>
+          <button type="button" class="btn btn-goda btn-sm member-toggle" data-member="hua" aria-controls="detail-hua" aria-expanded="false" data-closed-label="Learn more about me" data-open-label="Show less"><span class="toggle-label">Learn more about me</span> <i class="fa fa-chevron-down toggle-icon" aria-hidden="true"></i></button>
+
+          <p class="research-focus text-start mt-3"><strong>Research expertise:</strong> optical imaging systems for biomedical research, including wavefront engineering, high-resolution light-field microscopy, 3D super-resolution imaging, and 3D imaging flow cytometry, combined with deep learning and computational optics. Broader interests include quantum imaging, meta-photonics, and optical AI.</p>
+          <ul class="list-unstyled profile-contact text-start">
+            <li><i class="fa fa-fw fa-at"></i> <a href="mailto:xhua@g.ecc.u-tokyo.ac.jp">xhua@g.ecc.u-tokyo.ac.jp</a></li>
+            <li><i class="fa fa-fw fa-briefcase"></i> School of Medicine Building 5, 2-1 Seiryomachi, Aoba Ward, Sendai, Miyagi 980-0872, Japan</li>
+          </ul>
+          <iframe class="profile-map" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d306.29989483219106!2d140.8579397022948!3d38.26953270178361!2m3!1f0!2f39.405570338585186!3f0!3m2!1i1024!2i768!4f35!3m3!1m2!1s0x5f8a29c5476d805d%3A0x1e289af2122216fb!2z5p2x5YyX5aSn5a2m5Yy75a2m6YOoNeWPt-mkqA!5e1!3m2!1sen!2sus!4v1775009901180!5m2!1sen!2sus" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Map of Tohoku University School of Medicine Building 5"></iframe>
+          <a class="btn btn-goda btn-sm mt-3" href="vitae.html"><i class="far fa-file-pdf fa-fw"></i> Curriculum Vitae</a>
         </div>
       </div>
 
-      <div class="md:col-8 lg:col-9">
+      <div class="md:col-7 lg:col-8">
         <!-- All members -->
         <div class="row" id="member-grid">
           <!-- Member card template (copy into this grid):
-          <div class="sm:col-6 lg:col-4 mb-4">
+          <div class="lg:col-6 xl:col-4 mb-4">
             <div class="member-card text-center">
               <img class="rounded-circle img-fluid shadow-sm member-photo" src="img/member-id.jpg" alt="Member Name">
               <p class="member-name">Member Name</p>
@@ -78,7 +89,7 @@
             </div>
           </div>
           -->
-          <div class="sm:col-6 lg:col-4 mb-4">
+          <div class="lg:col-6 xl:col-4 mb-4">
             <a class="member-card member-open text-center d-block" href="index.html#recruiting">
               <span class="member-photo member-placeholder"><i class="fa fa-plus"></i></span>
               <p class="member-name">This could be you</p>
@@ -87,12 +98,9 @@
           </div>
         </div>
 
-        <!-- Xuanwen's details (shown instead of the grid) -->
+        <!-- Xuanwen's Career & Education (shown instead of the member grid) -->
         <div class="member-detail" id="detail-hua" hidden>
-          <p class="detail-affil">Assistant Professor, Goda Lab &middot; SiRIUS Institute of Medical Research &middot; School of Medicine, Tohoku University</p>
-          <p class="research-focus"><strong>Research expertise:</strong> optical imaging systems for biomedical research, including wavefront engineering, high-resolution light-field microscopy, 3D super-resolution imaging, and 3D imaging flow cytometry, combined with deep learning and computational optics. Broader interests include quantum imaging, meta-photonics, and optical AI.</p>
-
-          <h4 class="mt-4">Career &amp; Education</h4>
+          <h4>Career &amp; Education</h4>
           <div class="row">
             <div class="lg:col-6 mb-4">
               <h5 class="tl-heading"><i class="fa fa-fw fa-briefcase"></i> Positions</h5>
@@ -129,23 +137,10 @@
             </div>
           </div>
 
-          <div class="row align-items-start">
-            <div class="lg:col-6 mb-4">
-              <h5 class="tl-heading"><i class="fa fa-fw fa-map-marker-alt"></i> Contact</h5>
-              <ul class="list-unstyled profile-contact">
-                <li><i class="fa fa-fw fa-at"></i> <a href="mailto:xhua@g.ecc.u-tokyo.ac.jp">xhua@g.ecc.u-tokyo.ac.jp</a></li>
-                <li><i class="fa fa-fw fa-briefcase"></i> School of Medicine Building 5, 2-1 Seiryomachi, Aoba Ward, Sendai, Miyagi 980-0872, Japan</li>
-              </ul>
-              <iframe class="profile-map" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d306.29989483219106!2d140.8579397022948!3d38.26953270178361!2m3!1f0!2f39.405570338585186!3f0!3m2!1i1024!2i768!4f35!3m3!1m2!1s0x5f8a29c5476d805d%3A0x1e289af2122216fb!2z5p2x5YyX5aSn5a2m5Yy75a2m6YOoNeWPt-mkqA!5e1!3m2!1sen!2sus!4v1775009901180!5m2!1sen!2sus" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Map of Tohoku University School of Medicine Building 5"></iframe>
-              <a class="btn btn-goda btn-sm mt-3" href="vitae.html"><i class="far fa-file-pdf fa-fw"></i> Curriculum Vitae</a>
-            </div>
-            <div class="lg:col-6 mb-4">
-              <figure class="text-center hooding-photo mb-0">
-                <img class="rounded img-fluid shadow-sm" src="img/PhD hooding.jpg" alt="Ph.D. hooding ceremony, May 2024">
-                <figcaption class="small mt-2">Ph.D. hooding ceremony, May 2nd, 2024</figcaption>
-              </figure>
-            </div>
-          </div>
+          <figure class="text-center hooding-photo">
+            <img class="rounded img-fluid shadow-sm" src="img/PhD hooding.jpg" alt="Ph.D. hooding ceremony, May 2024">
+            <figcaption class="small mt-2">Ph.D. hooding ceremony, May 2nd, 2024</figcaption>
+          </figure>
         </div>
 
         <!-- Member detail template (copy below, same id as the card's data-member):
@@ -186,6 +181,28 @@
 
   <!-- Local scripts -->
   <script src="js/main.js"></script>
+
+  <script>
+    // Team Members: "Learn more" swaps the member grid for that member's details, and back
+    document.addEventListener("click", function(e) {
+      var btn = e.target.closest(".member-toggle");
+      if (!btn) return;
+      var id = btn.getAttribute("data-member");
+      var detail = document.getElementById("detail-" + id);
+      var grid = document.getElementById("member-grid");
+      if (!detail || !grid) return;
+      var opening = detail.hidden;
+      document.querySelectorAll(".member-detail").forEach(function(d) { d.hidden = true; });
+      document.querySelectorAll(".member-toggle").forEach(function(b) {
+        var open = opening && b.getAttribute("data-member") === id;
+        b.setAttribute("aria-expanded", open ? "true" : "false");
+        var label = b.querySelector(".toggle-label");
+        if (label) label.textContent = b.getAttribute(open ? "data-open-label" : "data-closed-label");
+      });
+      grid.hidden = opening;
+      detail.hidden = !opening;
+    });
+  </script>
 
   <script>
     $(document).ready(function() {
