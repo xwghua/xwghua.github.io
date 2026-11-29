@@ -683,3 +683,32 @@ input::placeholder {
 .home-carousel .carousel-item { aspect-ratio: auto !important; background: transparent; }
 .home-carousel .carousel-item > a { display: block; }
 .home-carousel .banner-img { width: 100%; height: auto !important; object-fit: initial !important; }
+
+/* Home: News archive, one year at a time */
+.news-archive {
+  background: var(--alice-blue);
+  border-radius: .75rem;
+  padding: .9rem 1rem .6rem;
+  margin: .5rem 0 .9rem;
+}
+.news-years { display: flex; flex-wrap: wrap; gap: .4rem; margin-bottom: .8rem; }
+.news-year-btn {
+  border: 1px solid var(--nd-blue);
+  background: #fff;
+  color: var(--nd-blue);
+  border-radius: 999px;
+  padding: .15rem .65rem;
+  font-size: .8rem;
+  font-weight: 600;
+  line-height: 1.5;
+  cursor: pointer;
+  transition: background-color .15s ease, color .15s ease;
+}
+.news-year-btn span { font-weight: 400; opacity: .7; margin-left: .15rem; }
+.news-year-btn:hover { background: #ece6f7; }
+.news-year-btn.active { background: var(--nd-blue); color: #fff; }
+.news-year-btn:focus-visible { outline: 2px solid var(--bright-blue); outline-offset: 2px; }
+.news-year { padding-left: 1.1rem; margin-bottom: 0; }
+.news-year[hidden] { display: none !important; }
+.news-year:not([hidden]) { animation: member-fade .2s ease; }
+.news-year p { margin-bottom: .25rem; }
