@@ -759,3 +759,5 @@ input::placeholder {
 #recruiting p { margin-bottom: .7rem; }
 #recruiting #recruit-areas { margin-bottom: .7rem; }
 #recruiting #recruit-areas li { margin-bottom: .15rem; }
+.news-title { display: flex; align-items: baseline; justify-content: space-between; gap: .5rem; flex-wrap: wrap; }
+.news-updated { font-size: .75rem; font-weight: 400; color: var(--slate-gray); }
