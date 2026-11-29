@@ -562,7 +562,8 @@ input::placeholder {
 
 
 /* Site header / menu (v5-style purple bar, white text) ------------------- */
-.site-header {
+.site-header,
+.nav-slot {
   background-color: var(--nd-blue);
   /* Tohoku emblem watermark on the right, cropped by the bar like the reference */
   background-image: url("../img/menu-pattern.png");
@@ -738,8 +739,17 @@ input::placeholder {
   --bs-primary-bg: #3E1485;
 }
 @media (max-width: 1279.98px) {
-  .site-header { background-size: 190px auto; background-position: right 70px top -28px; }
+  .site-header, .nav-slot { background-size: 190px auto; background-position: right 70px top -28px; }
 }
 @media (max-width: 575.98px) {
-  .site-header { background-size: 150px auto; background-position: right -35px top -45px; }
+  .site-header, .nav-slot { background-size: 150px auto; background-position: right -35px top -45px; }
 }
+
+/* The menu is injected after page load (w3IncludeHTML). Reserve its exact space and colour up front
+   so the banner and content below never jump; the menu content then fades in. */
+.nav-slot { display: block; min-height: 72px; }
+.site-header-inner { min-height: 72px; animation: nav-fade .3s ease; }
+@media (max-width: 575.98px) {
+  .nav-slot, .site-header-inner { min-height: 65px; }
+}
+@keyframes nav-fade { from { opacity: 0; } to { opacity: 1; } }
