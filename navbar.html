@@ -1,25 +1,29 @@
-   <!-- <nav class="navbar navbar-inverse"> -->
-   <nav class="navbar navbar-expand-md bg-navbar navbar-dark">
+   <nav class="navbar md:navbar-expand bg-navbar" data-bs-theme="dark">
       <div class="container">
          <a class="navbar-brand ps-2 montserrat dark-blue" href="https://xwghua.github.io/">
-            <img src="img/tohoku.png" alt="Tohoku logo" style="width: 5rem; margin-top: -0.8rem; vertical-align: middle;" class="img img-responsive"> Xuanwen Hua
+            <img src="img/tohoku.png" alt="Tohoku logo" style="width: 5rem; margin-top: -0.8rem; vertical-align: middle;" class="img img-fluid"> Xuanwen Hua
          </a>
-         <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-            <span class="navbar-toggler-icon"></span>
+         <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#navbarDrawer" aria-controls="navbarDrawer" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon" aria-hidden="true"></span>
          </button>
-         
-         <div class="collapse navbar-collapse" id="navbarSupportedContent">
-            <ul class="navbar-nav ms-auto me-2 pe-2">
-              <a class="nav-link montserrat" href="https://xwghua.github.io/">HOME</a>
-              <a class="nav-link montserrat" href="academics.html">About me</a>
-              <a class="nav-link montserrat" href="research.html">Research</a>
-              <a class="nav-link montserrat" href="publication.html">Publication</a>
-              <a class="nav-link montserrat" href="mentoring.html">Mentoring</a>
-              <a class="nav-link montserrat" href="more.html">More</a>
-              <a class="nav-link montserrat" href="https://goda.chem.s.u-tokyo.ac.jp/"  target="_blank">Goda Lab @ UTokyo</a>
-              <a class="nav-link montserrat" href="https://www.serendipity.sirius.tohoku.ac.jp/"  target="_blank">Goda Lab @ TohokuU</a>
-            </ul>
-          </div>
-         <!-- /.navbar-collapse -->
-      </div><!-- /.container-fluid -->
+
+         <dialog class="drawer drawer-end bg-navbar" id="navbarDrawer" aria-labelledby="navbarDrawerLabel">
+            <div class="drawer-header">
+               <h5 class="drawer-title" id="navbarDrawerLabel">Menu</h5>
+               <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
+            </div>
+            <div class="drawer-body">
+               <ul class="nav navbar-nav ms-auto me-2 pe-2">
+                  <li class="nav-item"><a class="nav-link montserrat" href="https://xwghua.github.io/">HOME</a></li>
+                  <li class="nav-item"><a class="nav-link montserrat" href="academics.html">About Hua Team</a></li>
+                  <li class="nav-item"><a class="nav-link montserrat" href="research.html">Research</a></li>
+                  <li class="nav-item"><a class="nav-link montserrat" href="publication.html">Publication</a></li>
+                  <li class="nav-item"><a class="nav-link montserrat" href="mentoring.html">Mentoring</a></li>
+                  <li class="nav-item"><a class="nav-link montserrat" href="more.html">More</a></li>
+                  <li class="nav-item"><a class="nav-link montserrat" href="https://goda.chem.s.u-tokyo.ac.jp/" target="_blank">Goda Lab @ UTokyo</a></li>
+                  <li class="nav-item"><a class="nav-link montserrat" href="https://www.serendipity.sirius.tohoku.ac.jp/" target="_blank">Goda Lab @ TohokuU</a></li>
+               </ul>
+            </div>
+         </dialog>
+      </div>
    </nav>

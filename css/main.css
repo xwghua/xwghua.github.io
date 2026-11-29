@@ -445,3 +445,119 @@ input::placeholder {
 .table.no-border th {
   border: none !important;
 }
+
+/* Home page: top banner, recruiting and news ---------------------------- */
+#top-banner img {
+  display: block;
+}
+
+.home-wrapper {
+  padding-top: 3rem !important;
+}
+
+#recruit-areas li {
+  margin-bottom: .35rem;
+}
+
+#news-column {
+  border-left: 1px solid var(--lightest-gray);
+}
+
+#news-column li {
+  font-size: .9rem;
+  margin-bottom: .4rem;
+}
+
+@media (max-width: 1023.98px) {
+  #news-column {
+    border-left: none;
+    margin-top: 2rem;
+  }
+}
+
+/* Publication tabs ------------------------------------------------------- */
+#pubTabs .nav-link {
+  color: var(--trench-blue);
+  font-weight: 600;
+}
+
+#pubTabs .nav-link.active {
+  color: var(--maroon);
+}
+
+
+/* About Hua Team page ----------------------------------------------------- */
+.about-page h3 { margin-top: 2.5rem; }
+.about-intro { font-size: 1.05rem; max-width: 60rem; }
+
+.profile-card,
+.member-card {
+  background: var(--alice-blue);
+  border-radius: .75rem;
+  padding: 1.5rem 1.25rem;
+  height: 100%;
+}
+
+.profile-photo { width: 62%; margin-bottom: 1rem; }
+.profile-name { font-size: 1.25rem; font-weight: 600; color: var(--trench-blue); }
+.profile-name-alt { color: var(--slate-gray); margin-bottom: .5rem; }
+.profile-role { font-weight: 600; color: var(--maroon); }
+.profile-affil { font-size: .9rem; line-height: 1.45; }
+.profile-contact { font-size: .85rem; margin: 1rem 0; }
+.profile-contact li { margin-bottom: .5rem; display: flex; gap: .4rem; }
+.profile-contact i { color: var(--trench-blue); margin-top: .2rem; }
+.profile-contact a { overflow-wrap: anywhere; }
+.profile-map { width: 100%; height: 180px; border: 0; border-radius: .5rem; }
+
+/* Vertical timeline */
+.timeline {
+  list-style: none;
+  margin: 0 0 0 .4rem;
+  padding: 0 0 0 1.4rem;
+  border-left: 2px solid var(--light-blue);
+}
+.timeline > li { position: relative; margin-bottom: 1.6rem; }
+.timeline > li:last-child { margin-bottom: 0; }
+.timeline > li::before {
+  content: "";
+  position: absolute;
+  left: calc(-1.4rem - 7px);
+  top: .3rem;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--bright-blue);
+  box-shadow: 0 0 0 3px var(--body-background);
+}
+.tl-when {
+  font-size: .8rem;
+  font-weight: 600;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+  color: var(--bright-blue);
+}
+.tl-what { font-weight: 600; color: var(--trench-blue); }
+.tl-where { font-size: .92rem; }
+.tl-details { font-size: .85rem; margin-top: .4rem; padding-left: 1.1rem; }
+.tl-details li { margin-bottom: .2rem; }
+
+/* Team member cards */
+.member-photo { width: 120px; height: 120px; object-fit: cover; margin-bottom: .75rem; }
+.member-name { font-weight: 600; color: var(--trench-blue); margin-bottom: .1rem; }
+.member-role { font-size: .85rem; margin-bottom: 0; }
+.member-open { text-decoration: none; border: 2px dashed var(--light-blue); background: transparent; }
+.member-open:hover { background: var(--alice-blue); }
+.member-placeholder {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: var(--light-blue);
+  color: var(--trench-blue);
+  font-size: 2rem;
+}
+
+.research-focus { font-size: .95rem; background: var(--alice-blue); border-left: 3px solid var(--bright-blue); padding: .75rem 1rem; border-radius: 0 .5rem .5rem 0; }
+.tl-heading { font-size: 1rem; font-weight: 600; margin-bottom: 1rem; }
+.tl-note { font-size: .85rem; margin-top: .3rem; color: var(--slate-gray); }
+.hooding-photo img { max-width: 60%; }
